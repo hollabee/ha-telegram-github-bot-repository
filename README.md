@@ -1,20 +1,14 @@
-# Home Assistant App Repository: Telegram GitHub Bot
+# Home Assistant App Repository: Telegram GitHub Bot v4
 
-Repository fuer eine Home Assistant App, die Telegram-Nachrichten als GitHub Issues erfasst.
+V4 bringt bessere Ticket-Veredelung, automatische Typisierung, Schutz gegen Test-/Ping-Issues und Debug-Kommandos.
 
-## Installation
+## Installation / Update
 
-1. Repository auf GitHub erstellen und diese Dateien pushen.
-2. In Home Assistant: Settings -> Apps -> App store -> Menue -> Repositories.
-3. GitHub-Repo-URL hinzufuegen.
-4. App `Telegram GitHub Bot` installieren, konfigurieren und starten.
+1. Dateien ins bestehende GitHub Repository kopieren.
+2. Commit + Push.
+3. In Home Assistant: Settings -> Apps -> App store -> Check for updates.
+4. Telegram GitHub Bot auf Version 4.0.0 updaten.
 
-## Update von v2.0.1
+## Wichtig
 
-Diese Version 2.0.2 fixt Claude-Antworten, die als Markdown-Codeblock mit ```json zurueckkommen.
-
-## Repo-URL Beispiel
-
-```text
-https://github.com/DEIN_USER/ha-telegram-github-bot-repository
-```
+`telegram_github_bot/config.yaml` muss im GitHub Repo direkt unter `telegram_github_bot/` liegen.

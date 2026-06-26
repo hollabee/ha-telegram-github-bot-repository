@@ -1,7 +1,7 @@
 name: "Telegram GitHub Bot"
-version: "2.0.2"
+version: "4.0.0"
 slug: "telegram_github_bot"
-description: "Telegram -> Claude -> GitHub Issues with optional voice and screenshots"
+description: "Telegram -> Claude -> GitHub Issues with classification, cleanup, voice and screenshots"
 startup: services
 boot: auto
 init: false
@@ -21,6 +21,9 @@ options:
   enable_claude_cleanup: true
   enable_voice: true
   enable_photos: true
+  enable_safety_ignore: true
+  enable_auto_type_labels: true
+  enable_priority_suggestion: false
   route_map_json: "{}"
 
 schema:
@@ -34,4 +37,7 @@ schema:
   enable_claude_cleanup: "bool"
   enable_voice: "bool"
   enable_photos: "bool"
+  enable_safety_ignore: "bool"
+  enable_auto_type_labels: "bool"
+  enable_priority_suggestion: "bool"
   route_map_json: "str"

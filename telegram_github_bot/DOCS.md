@@ -1,15 +1,17 @@
-# Telegram GitHub Bot
+# Telegram GitHub Bot v4
 
-## Beispielkonfiguration
+## Optionen
 
 ```yaml
-telegram_token: "123456:ABC..."
-github_token: "github_pat_..."
-anthropic_api_key: "sk-ant-..."
-openai_api_key: "sk-..."
 enable_claude_cleanup: true
-enable_voice: true
-enable_photos: true
+enable_auto_type_labels: true
+enable_safety_ignore: true
+enable_priority_suggestion: false
+```
+
+## Beispiel route_map_json
+
+```yaml
 route_map_json: >
   {
     "5496595716": {
@@ -25,3 +27,5 @@ route_map_json: >
 - `/ping`
 - `/route`
 - `/raw dein text`
+- `/help`
+- `/stats`

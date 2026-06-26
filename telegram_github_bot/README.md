@@ -1,3 +1,3 @@
-# Telegram GitHub Bot
+# Telegram GitHub Bot v4
 
-Telegram Text, Voice Notes und Screenshots/Fotos als GitHub Issues erfassen.
+Telegram Text, Voice Notes und Screenshots/Fotos als saubere GitHub Issues erfassen.
